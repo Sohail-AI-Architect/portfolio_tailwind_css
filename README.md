@@ -1,58 +1,33 @@
-# Portfolio Tailwind CSS
+# Tailwind portfolio
 
-A **modern, responsive personal portfolio website** built using **Tailwind CSS**. Perfect for showcasing your skills, projects, and experience with a clean, interactive design.
+Browse skills, selected work and contact information in a responsive personal portfolio.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/portfolio_tailwind_css/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/portfolio_tailwind_css/actions/workflows/ci.yml) ![Next.js 16.5.3](https://img.shields.io/badge/Next.js%2016.5.3-155e75?style=flat-square) ![React 19](https://img.shields.io/badge/React%2019-374151?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-6d28d9?style=flat-square)
 
-## 🚀 Features
+[Check runs](https://github.com/Sohail-AI-Architect/portfolio_tailwind_css/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/portfolio_tailwind_css/issues)
 
-- Fully **responsive design** for desktops, tablets, and mobile devices  
-- Sections for **About Me**, **Skills**, **Projects**, and **Contact**  
-- Smooth scrolling and interactive **hover animations**  
-- Built entirely with **Tailwind CSS** for fast, utility-first styling  
-- Easy to **customize and extend** for personal branding  
-- Optimized for **performance and accessibility**
+## How it works
 
----
+Next.js renders the portfolio. Tailwind handles responsive styles and AOS supplies scroll animations. Use the nested application folder as the project root for builds and hosting.
 
-## 🛠 Installation
+## Run locally
 
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/yourusername/portfolio_tailwind_css.git
-Navigate to the project folder:
+Use Node.js 24 and npm.
 
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/portfolio_tailwind_css.git
 cd portfolio_tailwind_css
-
-
-Install dependencies:
-
-npm install
-
-
-Start the development server:
-
+cd portfolio-tailwind-css-main/
+npm ci
 npm run dev
+~~~
 
-⚡ Usage
+Open [localhost:3000](http://localhost:3000). No environment credentials are required.
 
-Customize the About Me and Skills sections with your personal information.
+## Verify changes
 
-Replace placeholder projects with your real work.
-
-Adjust Tailwind CSS configuration for colors, fonts, and layout.
-
-📝 Contributing
-
-Contributions are welcome! Feel free to:
-
-Submit bug reports or feature requests
-
-Open pull requests for improvements or fixes
-
-Suggest enhancements for better UI/UX
-
-📄 License
-
-This project is licensed under the MIT License. See the LICENSE
- file for details.
+~~~sh
+npm run lint
+npm run typecheck
+npm run build
+~~~
